@@ -1,0 +1,1255 @@
+====================================================================================================
+ANÁLISIS DEL CRONOGRAMA EXISTENTE
+====================================================================================================
+
+HOJAS DISPONIBLES:
+----------------------------------------------------------------------------------------------------
+  - Hoja1
+  - Hoja2
+  - Hoja3
+
+====================================================================================================
+CONTENIDO DETALLADO
+====================================================================================================
+
+
+HOJA: Hoja1
+Dimensiones: C7:F231
+----------------------------------------------------------------------------------------------------
+
+Fila 7:
+  C: Semana
+  D: Dia
+  F: Fecha
+
+Fila 8:
+  C: 1
+  D: 1
+  E: mie
+  F: 2025-12-17 00:00:00
+
+Fila 9:
+  D: 2
+  E: jue
+  F: =F8+1
+
+Fila 10:
+  D: 3
+  E: vie
+  F: =F9+1
+
+Fila 11:
+  D: 4
+  E: sab
+  F: =F10+1
+
+Fila 12:
+  D: 5
+  E: dom
+  F: =F11+1
+
+Fila 13:
+  C: 2
+  D: 6
+  E: lun
+  F: =F12+1
+
+Fila 14:
+  D: 7
+  E: mar
+  F: =F13+1
+
+Fila 15:
+  D: 8
+  E: mie
+  F: =F14+1
+
+Fila 16:
+  D: 9
+  E: jue
+  F: =F15+1
+
+Fila 17:
+  D: 10
+  E: vie
+  F: =F16+1
+
+Fila 18:
+  D: 11
+  E: sab
+  F: =F17+1
+
+Fila 19:
+  D: 12
+  E: dom
+  F: =F18+1
+
+Fila 20:
+  C: 3
+  D: 13
+  E: lun
+  F: =F19+1
+
+Fila 21:
+  D: 14
+  E: mar
+  F: =F20+1
+
+Fila 22:
+  D: 15
+  E: mie
+  F: =F21+1
+
+Fila 23:
+  D: 16
+  E: jue
+  F: =F22+1
+
+Fila 24:
+  D: 17
+  E: vie
+  F: =F23+1
+
+Fila 25:
+  D: 18
+  E: sab
+  F: =F24+1
+
+Fila 26:
+  D: 19
+  E: dom
+  F: =F25+1
+
+Fila 27:
+  C: 4
+  D: 20
+  E: lun
+  F: =F26+1
+
+Fila 28:
+  D: 21
+  E: mar
+  F: =F27+1
+
+Fila 29:
+  D: 22
+  E: mie
+  F: =F28+1
+
+Fila 30:
+  D: 23
+  E: jue
+  F: =F29+1
+
+Fila 31:
+  D: 24
+  E: vie
+  F: =F30+1
+
+Fila 32:
+  D: 25
+  E: sab
+  F: =F31+1
+
+Fila 33:
+  D: 26
+  E: dom
+  F: =F32+1
+
+Fila 34:
+  C: 5
+  D: 27
+  E: lun
+  F: =F33+1
+
+Fila 35:
+  D: 28
+  E: mar
+  F: =F34+1
+
+Fila 36:
+  D: 29
+  E: mie
+  F: =F35+1
+
+Fila 37:
+  D: 30
+  E: jue
+  F: =F36+1
+
+Fila 38:
+  D: 31
+  E: vie
+  F: =F37+1
+
+Fila 39:
+  D: 32
+  E: sab
+  F: =F38+1
+
+Fila 40:
+  D: 33
+  E: dom
+  F: =F39+1
+
+Fila 41:
+  C: 6
+  D: 34
+  E: lun
+  F: =F40+1
+
+Fila 42:
+  D: 35
+  E: mar
+  F: =F41+1
+
+Fila 43:
+  D: 36
+  E: mie
+  F: =F42+1
+
+Fila 44:
+  D: 37
+  E: jue
+  F: =F43+1
+
+Fila 45:
+  D: 38
+  E: vie
+  F: =F44+1
+
+Fila 46:
+  D: 39
+  E: sab
+  F: =F45+1
+
+Fila 47:
+  D: 40
+  E: dom
+  F: =F46+1
+
+Fila 48:
+  C: 7
+  D: 41
+  E: lun
+  F: =F47+1
+
+Fila 49:
+  D: 42
+  E: mar
+  F: =F48+1
+
+Fila 50:
+  D: 43
+  E: mie
+  F: =F49+1
+
+Fila 51:
+  D: 44
+  E: jue
+  F: =F50+1
+
+Fila 52:
+  D: 45
+  E: vie
+  F: =F51+1
+
+Fila 53:
+  D: 46
+  E: sab
+  F: =F52+1
+
+Fila 54:
+  D: 47
+  E: dom
+  F: =F53+1
+
+Fila 55:
+  C: 8
+  D: 48
+  E: lun
+  F: =F54+1
+
+Fila 56:
+  D: 49
+  E: mar
+  F: =F55+1
+
+Fila 57:
+  D: 50
+  E: mie
+  F: =F56+1
+
+Fila 58:
+  D: 51
+  E: jue
+  F: =F57+1
+
+Fila 59:
+  D: 52
+  E: vie
+  F: =F58+1
+
+Fila 60:
+  D: 53
+  E: sab
+  F: =F59+1
+
+Fila 61:
+  D: 54
+  E: dom
+  F: =F60+1
+
+Fila 62:
+  C: 9
+  D: 55
+  E: lun
+  F: =F61+1
+
+Fila 63:
+  D: 56
+  E: mar
+  F: =F62+1
+
+Fila 64:
+  D: 57
+  E: mie
+  F: =F63+1
+
+Fila 65:
+  D: 58
+  E: jue
+  F: =F64+1
+
+Fila 66:
+  D: 59
+  E: vie
+  F: =F65+1
+
+Fila 67:
+  D: 60
+  E: sab
+  F: =F66+1
+
+Fila 68:
+  D: 61
+  E: dom
+  F: =F67+1
+
+Fila 69:
+  C: 10
+  D: 62
+  E: lun
+  F: =F68+1
+
+Fila 70:
+  D: 63
+  E: mar
+  F: =F69+1
+
+Fila 71:
+  D: 64
+  E: mie
+  F: =F70+1
+
+Fila 72:
+  D: 65
+  E: jue
+  F: =F71+1
+
+Fila 73:
+  D: 66
+  E: vie
+  F: =F72+1
+
+Fila 74:
+  D: 67
+  E: sab
+  F: =F73+1
+
+Fila 75:
+  D: 68
+  E: dom
+  F: =F74+1
+
+Fila 76:
+  C: 11
+  D: 69
+  E: lun
+  F: =F75+1
+
+Fila 77:
+  D: 70
+  E: mar
+  F: =F76+1
+
+Fila 78:
+  D: 71
+  E: mie
+  F: =F77+1
+
+Fila 79:
+  D: 72
+  E: jue
+  F: =F78+1
+
+Fila 80:
+  D: 73
+  E: vie
+  F: =F79+1
+
+Fila 81:
+  D: 74
+  E: sab
+  F: =F80+1
+
+Fila 82:
+  D: 75
+  E: dom
+  F: =F81+1
+
+Fila 83:
+  C: 12
+  D: 76
+  E: lun
+  F: =F82+1
+
+Fila 84:
+  D: 77
+  E: mar
+  F: =F83+1
+
+Fila 85:
+  D: 78
+  E: mie
+  F: =F84+1
+
+Fila 86:
+  D: 79
+  E: jue
+  F: =F85+1
+
+Fila 87:
+  D: 80
+  E: vie
+  F: =F86+1
+
+Fila 88:
+  D: 81
+  E: sab
+  F: =F87+1
+
+Fila 89:
+  D: 82
+  E: dom
+  F: =F88+1
+
+Fila 90:
+  C: 13
+  D: 83
+  E: lun
+  F: =F89+1
+
+Fila 91:
+  D: 84
+  E: mar
+  F: =F90+1
+
+Fila 92:
+  D: 85
+  E: mie
+  F: =F91+1
+
+Fila 93:
+  D: 86
+  E: jue
+  F: =F92+1
+
+Fila 94:
+  D: 87
+  E: vie
+  F: =F93+1
+
+Fila 95:
+  D: 88
+  E: sab
+  F: =F94+1
+
+Fila 96:
+  D: 89
+  E: dom
+  F: =F95+1
+
+Fila 97:
+  C: 14
+  D: 90
+  E: lun
+  F: =F96+1
+
+Fila 98:
+  D: 91
+  E: mar
+  F: =F97+1
+
+Fila 99:
+  D: 92
+  E: mie
+  F: =F98+1
+
+Fila 100:
+  D: 93
+  E: jue
+  F: =F99+1
+
+
+HOJA: Hoja2
+Dimensiones: C3:EK68
+----------------------------------------------------------------------------------------------------
+
+Fila 3:
+  D: 1
+  I: 2
+  P: 3
+  W: 4
+  AD: 5
+  AK: 6
+  AR: 7
+  AY: 8
+  BF: 9
+  BM: 10
+  BT: 11
+  CA: 12
+  CH: 13
+  CO: 14
+  CV: 15
+  DC: 16
+  DJ: 17
+  DQ: 18
+  DX: 19
+  EE: 20
+
+Fila 4:
+  D: mie
+  E: jue
+  F: vie
+  G: sab
+  H: dom
+  I: lun
+  J: mar
+  K: mie
+  L: jue
+  M: vie
+  N: sáb
+  O: dom
+  P: lun
+  Q: mar
+  R: mié
+  S: jue
+  T: vie
+  U: sáb
+  V: dom
+  W: lun
+  X: mar
+  Y: mié
+  Z: jue
+  AA: vie
+  AB: sáb
+  AC: dom
+  AD: lun
+  AE: mar
+  AF: mié
+  AG: jue
+  AH: vie
+  AI: sáb
+  AJ: dom
+  AK: lun
+  AL: mar
+  AM: mié
+  AN: jue
+  AO: vie
+  AP: sáb
+  AQ: dom
+  AR: lun
+  AS: mar
+  AT: mié
+  AU: jue
+  AV: vie
+  AW: sáb
+  AX: dom
+  AY: lun
+  AZ: mar
+  BA: mié
+  BB: jue
+  BC: vie
+  BD: sáb
+  BE: dom
+  BF: lun
+  BG: mar
+  BH: mié
+  BI: jue
+  BJ: vie
+  BK: sáb
+  BL: dom
+  BM: lun
+  BN: mar
+  BO: mié
+  BP: jue
+  BQ: vie
+  BR: sáb
+  BS: dom
+  BT: lun
+  BU: mar
+  BV: mié
+  BW: jue
+  BX: vie
+  BY: sáb
+  BZ: dom
+  CA: lun
+  CB: mar
+  CC: mié
+  CD: jue
+  CE: vie
+  CF: sáb
+  CG: dom
+  CH: lun
+  CI: mar
+  CJ: mié
+  CK: jue
+  CL: vie
+  CM: sáb
+  CN: dom
+  CO: lun
+  CP: mar
+  CQ: mié
+  CR: jue
+  CS: vie
+  CT: sáb
+  CU: dom
+  CV: lun
+  CW: mar
+  CX: mié
+  CY: jue
+  CZ: vie
+  DA: sáb
+  DB: dom
+  DC: lun
+  DD: mar
+  DE: mié
+  DF: jue
+  DG: vie
+  DH: sáb
+  DI: dom
+  DJ: lun
+  DK: mar
+  DL: mié
+  DM: jue
+  DN: vie
+  DO: sáb
+  DP: dom
+  DQ: lun
+  DR: mar
+  DS: mié
+  DT: jue
+  DU: vie
+  DV: sáb
+  DW: dom
+  DX: lun
+  DY: mar
+  DZ: mié
+  EA: jue
+  EB: vie
+  EC: sáb
+  ED: dom
+  EE: lun
+  EF: mar
+  EG: mié
+  EH: jue
+
+Fila 5:
+  D: 2025-12-17 00:00:00
+  E: =D5+1
+  F: =E5+1
+  G: =F5+1
+  H: =G5+1
+  I: =H5+1
+  J: =I5+1
+  K: =J5+1
+  L: =K5+1
+  M: =L5+1
+  N: =M5+1
+  O: =N5+1
+  P: =O5+1
+  Q: =P5+1
+  R: =Q5+1
+  S: =R5+1
+  T: =S5+1
+  U: =T5+1
+  V: =U5+1
+  W: =V5+1
+  X: =W5+1
+  Y: =X5+1
+  Z: =Y5+1
+  AA: =Z5+1
+  AB: =AA5+1
+  AC: =AB5+1
+  AD: =AC5+1
+  AE: =AD5+1
+  AF: =AE5+1
+  AG: =AF5+1
+  AH: =AG5+1
+  AI: =AH5+1
+  AJ: =AI5+1
+  AK: =AJ5+1
+  AL: =AK5+1
+  AM: =AL5+1
+  AN: =AM5+1
+  AO: =AN5+1
+  AP: =AO5+1
+  AQ: =AP5+1
+  AR: =AQ5+1
+  AS: =AR5+1
+  AT: =AS5+1
+  AU: =AT5+1
+  AV: =AU5+1
+  AW: =AV5+1
+  AX: =AW5+1
+  AY: =AX5+1
+  AZ: =AY5+1
+  BA: =AZ5+1
+  BB: =BA5+1
+  BC: =BB5+1
+  BD: =BC5+1
+  BE: =BD5+1
+  BF: =BE5+1
+  BG: =BF5+1
+  BH: =BG5+1
+  BI: =BH5+1
+  BJ: =BI5+1
+  BK: =BJ5+1
+  BL: =BK5+1
+  BM: =BL5+1
+  BN: =BM5+1
+  BO: =BN5+1
+  BP: =BO5+1
+  BQ: =BP5+1
+  BR: =BQ5+1
+  BS: =BR5+1
+  BT: =BS5+1
+  BU: =BT5+1
+  BV: =BU5+1
+  BW: =BV5+1
+  BX: =BW5+1
+  BY: =BX5+1
+  BZ: =BY5+1
+  CA: =BZ5+1
+  CB: =CA5+1
+  CC: =CB5+1
+  CD: =CC5+1
+  CE: =CD5+1
+  CF: =CE5+1
+  CG: =CF5+1
+  CH: =CG5+1
+  CI: =CH5+1
+  CJ: =CI5+1
+  CK: =CJ5+1
+  CL: =CK5+1
+  CM: =CL5+1
+  CN: =CM5+1
+  CO: =CN5+1
+  CP: =CO5+1
+  CQ: =CP5+1
+  CR: =CQ5+1
+  CS: =CR5+1
+  CT: =CS5+1
+  CU: =CT5+1
+  CV: =CU5+1
+  CW: =CV5+1
+  CX: =CW5+1
+  CY: =CX5+1
+  CZ: =CY5+1
+  DA: =CZ5+1
+  DB: =DA5+1
+  DC: =DB5+1
+  DD: =DC5+1
+  DE: =DD5+1
+  DF: =DE5+1
+  DG: =DF5+1
+  DH: =DG5+1
+  DI: =DH5+1
+  DJ: =DI5+1
+  DK: =DJ5+1
+  DL: =DK5+1
+  DM: =DL5+1
+  DN: =DM5+1
+  DO: =DN5+1
+  DP: =DO5+1
+  DQ: =DP5+1
+  DR: =DQ5+1
+  DS: =DR5+1
+  DT: =DS5+1
+  DU: =DT5+1
+  DV: =DU5+1
+  DW: =DV5+1
+  DX: =DW5+1
+  DY: =DX5+1
+  DZ: =DY5+1
+  EA: =DZ5+1
+  EB: =EA5+1
+  EC: =EB5+1
+  ED: =EC5+1
+  EE: =ED5+1
+  EF: =EE5+1
+  EG: =EF5+1
+  EH: =EG5+1
+
+Fila 6:
+  D: 1
+  E: 2
+  F: 3
+  G: 4
+  H: 5
+  I: 6
+  J: 7
+  K: 8
+  L: 9
+  M: 10
+  N: 11
+  O: 12
+  P: 13
+  Q: 14
+  R: 15
+  S: 16
+  T: 17
+  U: 18
+  V: 19
+  W: 20
+  X: 21
+  Y: 22
+  Z: 23
+  AA: 24
+  AB: 25
+  AC: 26
+  AD: 27
+  AE: 28
+  AF: 29
+  AG: 30
+  AH: 31
+  AI: 32
+  AJ: 33
+  AK: 34
+  AL: 35
+  AM: 36
+  AN: 37
+  AO: 38
+  AP: 39
+  AQ: 40
+  AR: 41
+  AS: 42
+  AT: 43
+  AU: 44
+  AV: 45
+  AW: 46
+  AX: 47
+  AY: 48
+  AZ: 49
+  BA: 50
+  BB: 51
+  BC: 52
+  BD: 53
+  BE: 54
+  BF: 55
+  BG: 56
+  BH: 57
+  BI: 58
+  BJ: 59
+  BK: 60
+  BL: 61
+  BM: 62
+  BN: 63
+  BO: 64
+  BP: 65
+  BQ: 66
+  BR: 67
+  BS: 68
+  BT: 69
+  BU: 70
+  BV: 71
+  BW: 72
+  BX: 73
+  BY: 74
+  BZ: 75
+  CA: 76
+  CB: 77
+  CC: 78
+  CD: 79
+  CE: 80
+  CF: 81
+  CG: 82
+  CH: 83
+  CI: 84
+  CJ: 85
+  CK: 86
+  CL: 87
+  CM: 88
+  CN: 89
+  CO: 90
+  CP: 91
+  CQ: 92
+  CR: 93
+  CS: 94
+  CT: 95
+  CU: 96
+  CV: 97
+  CW: 98
+  CX: 99
+  CY: 100
+  CZ: 101
+  DA: 102
+  DB: 103
+  DC: 104
+  DD: 105
+  DE: 106
+  DF: 107
+  DG: 108
+  DH: 109
+  DI: 110
+  DJ: 111
+  DK: 112
+  DL: 113
+  DM: 114
+  DN: 115
+  DO: 116
+  DP: 117
+  DQ: 118
+  DR: 119
+  DS: 120
+  DT: 121
+  DU: 122
+  DV: 123
+  DW: 124
+  DX: 125
+  DY: 126
+  DZ: 127
+  EA: 128
+  EB: 129
+  EC: 130
+  ED: 131
+  EE: 132
+  EF: 133
+  EG: 134
+  EH: 135
+
+Fila 7:
+  C: 1 | Fase 1 – Levantamiento | Recopilación de planos estructurales | Reunir planos originales del galpón | Planos digitales | Galpón CFS
+
+Fila 8:
+  C: 2 | Fase 1 – Levantamiento | Recopilación memoria de cálculo original | Obtener memoria original | Memoria original | Normativa antigua
+
+Fila 9:
+  C: 3 | Fase 1 – Levantamiento | Identificación normativa original | Normas sísmicas, viento y acero usadas | Listado normas | Base comparativa
+
+Fila 10:
+  C: 4 | Fase 1 – Levantamiento | Definición ubicación y condiciones del sitio | Zona sísmica y viento | Datos del sitio | Acciones
+
+Fila 11:
+  C: 5 | Fase 1 – Levantamiento | Visita a terreno | Inspección visual | Registro fotográfico | Recomendado
+
+Fila 12:
+  C: 6 | Fase 1 – Levantamiento | Identificación sistema estructural | Marcos, arriostres, diafragmas | Esquema estructural | Capítulo descriptivo
+
+Fila 13:
+  C: 7 | Fase 1 – Levantamiento | Identificación sistema de uniones | Uniones típicas del galpón | Esquema uniones | CFS
+
+Fila 15:
+  C: 8 | Fase 2 – Marco normativo | Estudio NCh2369 antigua | Análisis sísmico original | Resumen normativo | Teórico
+
+Fila 16:
+  C: 9 | Fase 2 – Marco normativo | Estudio normativa viento antigua | NCh432 u otra | Resumen normativo | Teórico
+
+Fila 17:
+  C: 10 | Fase 2 – Marco normativo | Estudio normativa acero original | Norma usada originalmente | Resumen normativo | CFS
+
+Fila 18:
+  C: 11 | Fase 2 – Marco normativo | Estudio NCh2369 versión 2025 | Cambios sísmicos | Resumen normativo | Actual
+
+Fila 19:
+  C: 12 | Fase 2 – Marco normativo | Estudio normativa viento 2025 | Nueva norma viento | Resumen normativo | Actual
+
+Fila 20:
+  C: 13 | Fase 2 – Marco normativo | Estudio NCh 427/2 | Acero conformado en frío | Resumen normativo | Obligatorio
+
+Fila 21:
+  C: 14 | Fase 2 – Marco normativo | Estudio NCh 427/1 | Disposiciones generales | Resumen normativo | Complementaria
+
+Fila 22:
+  C: 15 | Fase 2 – Marco normativo | Comparación sismo antiguo vs nuevo | Diferencias normativas | Tabla comparativa | Aporte
+
+Fila 23:
+  C: 16 | Fase 2 – Marco normativo | Comparación viento antiguo vs nuevo | Diferencias normativas | Tabla comparativa | Aporte
+
+Fila 25:
+  C: XX | HITO ACADÉMICO | presentación de tesis ante la comisión
+
+Fila 27:
+  C: 17 | Fase 3 – Cargas | Definición cargas permanentes | Peso propio | Cargas D | Base
+
+Fila 28:
+  C: 18 | Fase 3 – Cargas | Definición cargas de uso | Sobrecargas | Cargas L | NCh1537
+
+Fila 29:
+  C: 19 | Fase 3 – Cargas | Definición acción sísmica antigua | Según norma original | Caso sísmico | SAP
+
+Fila 30:
+  C: 20 | Fase 3 – Cargas | Definición acción sísmica nueva | Según norma 2025 | Caso sísmico | SAP
+
+Fila 31:
+  C: 21 | Fase 3 – Cargas | Definición acción viento antigua | Norma original | Caso viento | SAP
+
+Fila 32:
+  C: 22 | Fase 3 – Cargas | Definición acción viento nueva | Norma 2025 | Caso viento | SAP
+
+Fila 33:
+  C: 23 | Fase 3 – Cargas | Definición combinaciones antiguas | Combinaciones originales | Comb. antiguas | SAP
+
+Fila 34:
+  C: 24 | Fase 3 – Cargas | Definición combinaciones nuevas | Combinaciones actuales | Comb. nuevas | SAP
+
+Fila 36:
+  C: 25 | Fase 4 – Modelación | Modelación geométrica | Modelo estructural | Modelo base | CFS
+
+Fila 37:
+  C: 26 | Fase 4 – Modelación | Definición materiales | Acero conformado | Materiales | NCh 427
+
+Fila 38:
+  C: 27 | Fase 4 – Modelación | Definición secciones | Perfiles reales | Secciones | Esbeltez
+
+Fila 39:
+  C: 28 | Fase 4 – Modelación | Definición apoyos | Condiciones de borde | Apoyos | Idealización
+
+Fila 40:
+  C: 29 | Fase 4 – Modelación | Definición masas sísmicas | Masa dinámica | Masas | Sismo
+
+Fila 41:
+  C: 30 | Fase 4 – Modelación | Definición diafragmas | Rigidez techumbre | Diafragmas | CFS
+
+Fila 42:
+  C: 31 | Fase 4 – Modelación | Verificación del modelo | Modos y periodos | Modelo validado | Control
+
+Fila 44:
+  C: 32 | Fase 5 – Análisis | Análisis estructural normativa antigua | Ejecución análisis | Resultados antiguos | SAP
+
+Fila 45:
+  C: 33 | Fase 5 – Análisis | Análisis estructural normativa nueva | Ejecución análisis | Resultados nuevos | SAP
+
+Fila 46:
+  C: 34 | Fase 5 – Análisis | Extracción resultados sísmicos | Cortante, derivas | Tablas resultados | Comparables
+
+Fila 47:
+  C: 35 | Fase 5 – Análisis | Extracción resultados viento | Esfuerzos y desplazamientos | Tablas resultados | Comparables
+
+Fila 49:
+  C: 36 | HITO ACADÉMICO | ENTREGA 70% TESIS | Documento con marco teórico, modelo, cargas y resultados | Documento 70% | Análisis completo, sin conclusiones finales
+
+Fila 51:
+  C: 37 | Fase 6 – Análisis de uniones | Identificación uniones críticas | Uniones CFS relevantes | Listado uniones | Importante
+
+Fila 52:
+  C: 38 | Fase 6 – Análisis de uniones | Verificación uniones normativa antigua | Chequeo original | Resultados uniones | Comparativo
+
+Fila 53:
+  C: 39 | Fase 6 – Análisis de uniones | Verificación uniones normativa nueva | Chequeo NCh 427/2 | Resultados uniones | Comparativo
+
+Fila 54:
+  C: 40 | Fase 6 – Análisis de uniones | Comparación comportamiento uniones | Demanda vs capacidad | Tabla comparativa | Aporte
+
+Fila 56:
+  C: 41 | Fase 7 – Comparativo | Comparación cortante basal | Sismo antiguo vs nuevo | Gráfico | Aporte
+
+Fila 57:
+  C: 42 | Fase 7 – Comparativo | Comparación derivas | Desplazamientos | Gráfico | Servicio
+
+Fila 58:
+  C: 43 | Fase 7 – Comparativo | Comparación esfuerzos | Solicitaciones críticas | Tabla | Técnica
+
+Fila 59:
+  C: 44 | Fase 7 – Comparativo | Identificación elementos críticos | Elementos no conformes | Análisis crítico | Discusión
+
+Fila 60:
+  C: 45 | Fase 7 – Comparativo | Discusión técnica global | Interpretación ingenieril | Capítulo discusión | Clave
+
+Fila 62:
+  C: 46 | Fase 8 – Conclusiones | Elaboración conclusiones | Conclusiones finales | Capítulo conclusiones | Cierre
+
+Fila 63:
+  C: 47 | Fase 8 – Conclusiones | Elaboración recomendaciones | Trabajos futuros | Recomendaciones | Cierre
+
+Fila 65:
+  C: 48 | Fase 9 – Entrega final | Redacción documento final | Documento completo | Entrega 100% | Final
+
+Fila 66:
+  C: 49 | Fase 9 – Entrega final | Preparación presentación | Diapositivas | PPT defensa | Síntesis
+
+Fila 67:
+  C: 50 | Fase 9 – Entrega final | Ensayo defensa | Preparación oral | Defensa ensayada | Seguridad
+
+Fila 68:
+  C: 51 | Fase 9 – Entrega final | Defensa de tesis | Presentación final | Tesis aprobada | Fin
+
+
+HOJA: Hoja3
+Dimensiones: D12:D71
+----------------------------------------------------------------------------------------------------
+
+Fila 12:
+  D: 1 | Fase 1 – Levantamiento | Recopilación de planos estructurales | Reunir planos originales del galpón | Planos digitales | Galpón CFS
+
+Fila 13:
+  D: 2 | Fase 1 – Levantamiento | Recopilación memoria de cálculo original | Obtener memoria original | Memoria original | Normativa antigua
+
+Fila 14:
+  D: 3 | Fase 1 – Levantamiento | Identificación normativa original | Normas sísmicas, viento y acero usadas | Listado normas | Base comparativa
+
+Fila 15:
+  D: 4 | Fase 1 – Levantamiento | Definición ubicación y condiciones del sitio | Zona sísmica y viento | Datos del sitio | Acciones
+
+Fila 16:
+  D: 5 | Fase 1 – Levantamiento | Visita a terreno | Inspección visual | Registro fotográfico | Recomendado
+
+Fila 17:
+  D: 6 | Fase 1 – Levantamiento | Identificación sistema estructural | Marcos, arriostres, diafragmas | Esquema estructural | Capítulo descriptivo
+
+Fila 18:
+  D: 7 | Fase 1 – Levantamiento | Identificación sistema de uniones | Uniones típicas del galpón | Esquema uniones | CFS
+
+Fila 20:
+  D: 8 | Fase 2 – Marco normativo | Estudio NCh2369 antigua | Análisis sísmico original | Resumen normativo | Teórico
+
+Fila 21:
+  D: 9 | Fase 2 – Marco normativo | Estudio normativa viento antigua | NCh432 u otra | Resumen normativo | Teórico
+
+Fila 22:
+  D: 10 | Fase 2 – Marco normativo | Estudio normativa acero original | Norma usada originalmente | Resumen normativo | CFS
+
+Fila 23:
+  D: 11 | Fase 2 – Marco normativo | Estudio NCh2369 versión 2025 | Cambios sísmicos | Resumen normativo | Actual
+
+Fila 24:
+  D: 12 | Fase 2 – Marco normativo | Estudio normativa viento 2025 | Nueva norma viento | Resumen normativo | Actual
+
+Fila 25:
+  D: 13 | Fase 2 – Marco normativo | Estudio NCh 427/2 | Acero conformado en frío | Resumen normativo | Obligatorio
+
+Fila 26:
+  D: 14 | Fase 2 – Marco normativo | Estudio NCh 427/1 | Disposiciones generales | Resumen normativo | Complementaria
+
+Fila 27:
+  D: 15 | Fase 2 – Marco normativo | Comparación sismo antiguo vs nuevo | Diferencias normativas | Tabla comparativa | Aporte
+
+Fila 28:
+  D: 16 | Fase 2 – Marco normativo | Comparación viento antiguo vs nuevo | Diferencias normativas | Tabla comparativa | Aporte
+
+Fila 30:
+  D: 17 | Fase 3 – Cargas | Definición cargas permanentes | Peso propio | Cargas D | Base
+
+Fila 31:
+  D: 18 | Fase 3 – Cargas | Definición cargas de uso | Sobrecargas | Cargas L | NCh1537
+
+Fila 32:
+  D: 19 | Fase 3 – Cargas | Definición acción sísmica antigua | Según norma original | Caso sísmico | SAP
+
+Fila 33:
+  D: 20 | Fase 3 – Cargas | Definición acción sísmica nueva | Según norma 2025 | Caso sísmico | SAP
+
+Fila 34:
+  D: 21 | Fase 3 – Cargas | Definición acción viento antigua | Norma original | Caso viento | SAP
+
+Fila 35:
+  D: 22 | Fase 3 – Cargas | Definición acción viento nueva | Norma 2025 | Caso viento | SAP
+
+Fila 36:
+  D: 23 | Fase 3 – Cargas | Definición combinaciones antiguas | Combinaciones originales | Comb. antiguas | SAP
+
+Fila 37:
+  D: 24 | Fase 3 – Cargas | Definición combinaciones nuevas | Combinaciones actuales | Comb. nuevas | SAP
+
+Fila 39:
+  D: 25 | Fase 4 – Modelación | Modelación geométrica | Modelo estructural | Modelo base | CFS
+
+Fila 40:
+  D: 26 | Fase 4 – Modelación | Definición materiales | Acero conformado | Materiales | NCh 427
+
+Fila 41:
+  D: 27 | Fase 4 – Modelación | Definición secciones | Perfiles reales | Secciones | Esbeltez
+
+Fila 42:
+  D: 28 | Fase 4 – Modelación | Definición apoyos | Condiciones de borde | Apoyos | Idealización
+
+Fila 43:
+  D: 29 | Fase 4 – Modelación | Definición masas sísmicas | Masa dinámica | Masas | Sismo
+
+Fila 44:
+  D: 30 | Fase 4 – Modelación | Definición diafragmas | Rigidez techumbre | Diafragmas | CFS
+
+Fila 45:
+  D: 31 | Fase 4 – Modelación | Verificación del modelo | Modos y periodos | Modelo validado | Control
+
+Fila 47:
+  D: 32 | Fase 5 – Análisis | Análisis estructural normativa antigua | Ejecución análisis | Resultados antiguos | SAP
+
+Fila 48:
+  D: 33 | Fase 5 – Análisis | Análisis estructural normativa nueva | Ejecución análisis | Resultados nuevos | SAP
+
+Fila 49:
+  D: 34 | Fase 5 – Análisis | Extracción resultados sísmicos | Cortante, derivas | Tablas resultados | Comparables
+
+Fila 50:
+  D: 35 | Fase 5 – Análisis | Extracción resultados viento | Esfuerzos y desplazamientos | Tablas resultados | Comparables
+
+Fila 52:
+  D: 36 | HITO ACADÉMICO | ENTREGA 70% TESIS | Documento con marco teórico, modelo, cargas y resultados | Documento 70% | Análisis completo, sin conclusiones finales
+
+Fila 54:
+  D: 37 | Fase 6 – Análisis de uniones | Identificación uniones críticas | Uniones CFS relevantes | Listado uniones | Importante
+
+Fila 55:
+  D: 38 | Fase 6 – Análisis de uniones | Verificación uniones normativa antigua | Chequeo original | Resultados uniones | Comparativo
+
+Fila 56:
+  D: 39 | Fase 6 – Análisis de uniones | Verificación uniones normativa nueva | Chequeo NCh 427/2 | Resultados uniones | Comparativo
+
+Fila 57:
+  D: 40 | Fase 6 – Análisis de uniones | Comparación comportamiento uniones | Demanda vs capacidad | Tabla comparativa | Aporte
+
+Fila 59:
+  D: 41 | Fase 7 – Comparativo | Comparación cortante basal | Sismo antiguo vs nuevo | Gráfico | Aporte
+
+Fila 60:
+  D: 42 | Fase 7 – Comparativo | Comparación derivas | Desplazamientos | Gráfico | Servicio
+
+Fila 61:
+  D: 43 | Fase 7 – Comparativo | Comparación esfuerzos | Solicitaciones críticas | Tabla | Técnica
+
+Fila 62:
+  D: 44 | Fase 7 – Comparativo | Identificación elementos críticos | Elementos no conformes | Análisis crítico | Discusión
+
+Fila 63:
+  D: 45 | Fase 7 – Comparativo | Discusión técnica global | Interpretación ingenieril | Capítulo discusión | Clave
+
+Fila 65:
+  D: 46 | Fase 8 – Conclusiones | Elaboración conclusiones | Conclusiones finales | Capítulo conclusiones | Cierre
+
+Fila 66:
+  D: 47 | Fase 8 – Conclusiones | Elaboración recomendaciones | Trabajos futuros | Recomendaciones | Cierre
+
+Fila 68:
+  D: 48 | Fase 9 – Entrega final | Redacción documento final | Documento completo | Entrega 100% | Final
+
+Fila 69:
+  D: 49 | Fase 9 – Entrega final | Preparación presentación | Diapositivas | PPT defensa | Síntesis
+
+Fila 70:
+  D: 50 | Fase 9 – Entrega final | Ensayo defensa | Preparación oral | Defensa ensayada | Seguridad
+
+Fila 71:
+  D: 51 | Fase 9 – Entrega final | Defensa de tesis | Presentación final | Tesis aprobada | Fin
+

@@ -1,0 +1,10 @@
+\babel@toc {spanish}{}\relax 
+\babel@toc {spanish}{}\relax 
+\beamer@sectionintoc {1}{INTRODUCCIÓN}{3}{0}{1}
+\beamer@sectionintoc {2}{OBJETIVOS}{5}{0}{2}
+\beamer@sectionintoc {3}{DESCRIPCIÓN DEL PROBLEMA}{6}{0}{3}
+\beamer@sectionintoc {4}{ALCANCES}{8}{0}{4}
+\beamer@sectionintoc {5}{LIMITACIONES}{9}{0}{5}
+\beamer@sectionintoc {6}{METODOLOGÍA}{10}{0}{6}
+\beamer@sectionintoc {7}{MODELO COMPUTACIONAL}{16}{0}{7}
+\beamer@sectionintoc {8}{CONCLUSIONES Y COMENTARIOS}{17}{0}{8}

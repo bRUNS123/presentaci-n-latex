@@ -1,0 +1,372 @@
+\documentclass[11.5pt,aspectratio=169,handout]{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-lcroman]{babel}
+\usepackage{csquotes}
+\addto\shorthandsspanish{\spanishdeactivate{~<>}}
+\selectlanguage{spanish}
+\usepackage{amsmath,amsfonts,amssymb,bm}
+\usepackage{graphicx,subfigure,booktabs}
+	\graphicspath{{Figuras/}{Figuras/Fondo/}{Figuras/Imagenes/}}
+\usepackage{color}
+\usepackage{soul}
+\usepackage{lipsum}
+\usepackage{ragged2e}
+%%
+\usepackage{cancel}
+\newcommand{\Cancel}[2][black]{{\color{#1}\cancel{\color{black}#2}}}% \Cancel[red]{R}
+\newcommand\CancelTo[3][black]{\renewcommand\CancelColor{\color{#1}}\cancelto{#2}{#3}} % Cancel flecha color \CancelTo[red]{\infty}{a^2}
+%%
+\usepackage{mathtools}
+\usepackage{setspace} % para el espacio de las filas de la tabla
+\usepackage{multicol} % Columnas
+%tikz
+\usepackage{tikz}
+\usetikzlibrary{calc,trees,positioning,arrows.meta,chains,shapes.geometric,%
+    decorations.pathreplacing,decorations.pathmorphing,shapes,%
+    matrix,shapes.symbols}
+%
+\usetheme{Madrid}
+\usecolortheme{dolphin}
+\usepackage{longtable}
+%\setbeamertemplate{navigation symbols}{} %esconde botones de navegación
+\setbeamercovered{transparent}
+\setbeamercolor{alerted text}{fg=blue!75!black} %Cambia Color Alerta
+
+%Citation Package
+\usepackage[backend=biber, style=authoryear]{biblatex}
+\addbibresource{biblio.bib}
+\renewcommand*{\bibfont}{\tiny} % Reduce tamaño solo de las referencias
+\setlength\bibitemsep{0pt} % Elimina espacio extra entre referencias
+\setlength\bibhang{1em} % Sangría francesa más pequeña
+
+% Suprimir URLs en la presentación (entradas muy largas)
+\AtEveryBibitem{\clearfield{url}\clearfield{urldate}}
+
+%Pie de pagina
+\setbeamertemplate{footline}[text line]{%
+  \parbox{\linewidth}{\vspace*{-8pt}Presentación N°2\hfill\insertshortauthor\hfill\insertframenumber{} / \inserttotalframenumber}}
+\setbeamertemplate{navigation symbols}{}
+
+%Numeracion de figuras
+\setbeamertemplate{caption}[numbered]
+
+%posit
+\setbeamercolor{postit}{fg=black,bg=yellow!20}
+
+% Título de frame centrado con subrayado
+\newcommand{\ctitle}[1]{\frametitle{\centerline{\underline{#1}}}}
+
+%------------------------------------------------------------
+\usepackage{color, colortbl}
+\usepackage{multirow}
+\usepackage{tabularray}
+\definecolor{Gray}{gray}{0.9}
+\definecolor{LightCyan}{rgb}{0.88,1,1}
+
+%Tamaño Caption
+\setbeamerfont{caption}{size=\scriptsize}
+%%%--------------------------------------------------------------------------------
+
+\setbeamercolor{block title}{bg=blue!20}
+
+\title{{\large Comparación del diseño estructural de un galpón de acero en base a la actualización de la norma sísmica (NCh2369) y la norma de viento (NCh432)}}
+
+\subtitle{{\small Presentación N°2: Para optar al Título de Ingeniero Civil en Obras Civiles}}
+
+\author[B. Franco, C. Bordones]{%
+  {\small \textbf{Bruno Alonso Franco Sentis} \quad \textbf{Cristofer Walter Bordones Armijo}}\\
+  {\footnotesize Profesor Guía: Jorge Pi Luco\\
+  Departamento de Ingeniería en Obras Civiles}}
+
+\date{{\footnotesize Semestre 2, 2025}}
+
+\centering 
+
+
+\begin{document}
+
+\usebackgroundtemplate{
+    \includegraphics[width=\paperwidth,height=0.96\paperheight]{Lamina.png}
+    }
+
+%The next statement creates the title page.
+\begin{frame}[plain]
+    \begin{columns}
+        \column{0.15\paperwidth}
+        % Espacio para la franja lateral
+        \column{0.85\paperwidth}
+        \titlepage
+    \end{columns}
+\end{frame}
+
+%---------------------------------------------------------
+\begin{frame}[plain]
+    \ctitle{TABLA DE CONTENIDOS}
+    \begin{columns}
+        \column{0.18\paperwidth}
+        \column{0.79\paperwidth}
+        \tableofcontents
+    \end{columns}
+\end{frame}
+%---------------------------------------------------------
+
+%---------------------------------------------------------
+%SLADE-03
+\section{INTRODUCCIÓN}
+
+\begin{frame}
+
+\ctitle{INTRODUCCIÓN}
+
+\begin{minipage}{0.75\textwidth}
+\vspace{-3mm}
+\begin{itemize}\footnotesize
+
+    \item \justifying Los galpones industriales de acero presentan alta sensibilidad a solicitaciones sísmicas y de viento por su baja masa, grandes luces y esbeltez, controlándose frecuentemente por estados límite de servicio y resistencia.
+    \vspace{0mm}
+    \item El diseño sísmico se rige por \alert{NCh2369} y las acciones de viento por \alert{NCh432}; ambas actualizadas el año \alert{2025}.
+    \vspace{0mm}
+    \item Parte del parque construido reciente fue diseñado con versiones anteriores (\alert{NCh2369Of.2003}, \alert{NCh432Of.1971}), generando diferencias en cortes basales, desplazamientos y solicitaciones.
+    \vspace{0mm}
+    \item La estructura es un galpón industrial recepcionado en 2022, ubicado en Maipú, con \alert{4.304\,m$^2$} en planta y \alert{7,53\,m} de altura al hombro.
+    \vspace{0mm}
+    \item El problema central es cuantificar el efecto de la actualización normativa y definir refuerzos conceptuales necesarios.
+\end{itemize}
+\end{minipage}
+
+\end{frame}
+
+%---------------------------------------------------------
+%SLADE-04
+\section{OBJETIVOS}
+
+\begin{frame}
+
+\ctitle{OBJETIVOS}
+
+\begin{minipage}{0.7\textwidth}
+\normalsize{\alert<+>{Objetivo General}}
+
+\justifying
+\vspace{2mm}
+Comparar las respuestas relevantes para el diseño estructural de un galpón industrial de acero, considerando las actualizaciones de las normas \alert{NCh2369} (sismo) y \alert{NCh432} (viento) respecto de sus versiones anteriores, evaluando el impacto sobre la respuesta global y sobre la utilización de perfiles y conexiones.
+\vspace{2mm}
+
+\end{minipage}
+
+\end{frame}
+
+%---------------------------------------------------------
+%SLADE-05
+\begin{frame}
+
+\ctitle{OBJETIVOS}
+
+\begin{minipage}{0.7\textwidth}
+\normalsize{\alert<+>{Objetivos Específicos}}
+\vspace{1mm}
+\justifying
+\begin{itemize}\footnotesize
+\setlength{\itemsep}{1.5mm}\setlength{\parsep}{0pt}
+    \item Levantar información estructural del galpón, identificando geometría y escuadrías reales de perfiles mediante mediciones y verificación en terreno.
+    \item Modelar el galpón considerando acero \alert{ASTM A36} y perfiles conformados en frío de acuerdo con \alert{AISI S100} y \alert{NCh427/2}.
+    \item Evaluar y comparar resultados bajo combinaciones de carga \alert{NCh3171}, utilizando: (i) \alert{NCh2369Of.2003} vs. actualizada y (ii) \alert{NCh432Of.1971} vs. actualizada.
+    \item Comparar métricas: cortes basales, desplazamientos laterales y factores de utilización en perfiles y conexiones.
+    \item Proponer refuerzos \alert{a nivel conceptual} para cumplir normativa vigente, estimando efecto en demandas y peso estructural.
+\end{itemize}
+
+\end{minipage}
+
+\end{frame}
+
+%---------------------------------------------------------
+%SLADE-06
+\section{DESCRIPCIÓN DEL PROBLEMA}
+
+\begin{frame}
+
+\ctitle{DESCRIPCIÓN DEL PROBLEMA}
+
+\begin{minipage}{0.75\textwidth}
+\vspace{-2mm}
+\begin{itemize}\small
+
+    \item \justifying El galpón industrial fue diseñado bajo normativas de cargas eventuales hoy desactualizadas, por lo que la seguridad y desempeño frente a las exigencias actuales no se encuentran verificados.
+    \vspace{1mm}
+    \item Las actualizaciones de \alert{NCh2369} y \alert{NCh432} pueden modificar de forma significativa las acciones de diseño y, por ende, las solicitaciones internas en miembros y uniones.
+    \vspace{1mm}
+    \item Estructuras livianas y de gran área en planta suelen presentar control por derivas, desplazamientos laterales y/o verificación de estabilidad global, especialmente ante viento.
+    \vspace{1mm}
+    \item La verificación debe considerar la condición \alert{existente}: propiedades geométricas reales y calidad material estimada, lo que condiciona la confianza y alcance de los resultados.
+    \vspace{1mm}
+    \item El estudio busca responder: \alert{¿cuánto cambian las demandas?} y \alert{¿qué adecuaciones conceptuales son necesarias} para cumplir con las versiones actuales sin rehacer completamente el diseño.
+\end{itemize}
+\end{minipage}
+\end{frame}
+
+%---------------------------------------------------------
+%SLADE-07
+\section{ALCANCES}
+
+\begin{frame}
+
+\ctitle{ALCANCES}
+
+\begin{minipage}{0.75\textwidth}
+\vspace{-2mm}
+\begin{itemize}\small
+
+    \item \justifying Calidad de acero estándar \alert{ASTM A36}.
+    \vspace{1mm}
+    \item Diseño basado en la especificación \alert{AISI S100} y la norma \alert{NCh427/2}, dado que los perfiles son conformados en frío.
+    \vspace{1mm}
+    \item Diseño estructural en base al levantamiento estructural realizado en terreno.
+    \vspace{1mm}
+    \item Evaluación sísmica conforme a \alert{NCh2369}, según la versión oficial \alert{2003} y la actualización \alert{2025}.
+    \vspace{1mm}
+    \item Evaluación de viento conforme a \alert{NCh432}, según la versión oficial \alert{1971} y la actualización \alert{2025}.
+\end{itemize}
+\end{minipage}
+\end{frame}
+
+%---------------------------------------------------------
+%SLADE-08
+\section{LIMITACIONES}
+
+\begin{frame}
+
+\ctitle{LIMITACIONES}
+
+\begin{minipage}{0.75\textwidth}
+\vspace{-2mm}
+\begin{itemize}\small
+
+    \item \justifying No se considera la estimación de costos ni análisis económico de las alternativas de refuerzo o adecuación.
+    \vspace{1mm}
+    \item Los resultados del análisis están condicionados a la calidad de los materiales \alert{estimada}.
+    \vspace{1mm}
+    \item Las propuestas de refuerzo o adecuación se presentan \alert{a nivel conceptual}, sin desarrollar planos, detalles constructivos ni especificaciones de ejecución.
+    \vspace{1mm}
+    \item No se realiza estudio de suelos ni análisis de fundaciones.
+\end{itemize}
+\end{minipage}
+\end{frame}
+
+%---------------------------------------------------------
+%SLADE-09
+\section{METODOLOGÍA}
+
+\begin{frame}
+
+\ctitle{METODOLOGÍA}
+
+\begin{minipage}{0.75\textwidth}
+\vspace{-2mm}
+\begin{itemize}\small
+
+    \item \justifying \textbf{Recopilación y levantamiento:} revisión de planos de diseño y medición en terreno (espesores y geometría de perfiles tubulares/conformados), definiendo escuadrías instaladas.
+    \vspace{1mm}
+    \item \textbf{Modelación estructural:} construcción del modelo del galpón (miembros, arriostramientos, diafragmas/rigideces asumidas, y representaciones de uniones), con propiedades consistentes con acero ASTM A36.
+    \vspace{1mm}
+    \item \textbf{Definición de cargas y combinaciones:} acciones permanentes y sobrecargas; viento y sismo según versiones antiguas y actualizadas; combinaciones según \alert{NCh3171}.
+    \vspace{1mm}
+    \item \textbf{Análisis y comparación:} extracción de cortes basales, desplazamientos laterales máximos, esfuerzos internos, y factores de utilización en perfiles y conexiones.
+    \vspace{1mm}
+    \item \textbf{Adecuación conceptual:} definición de alternativas de refuerzo (p.ej., arriostramientos, aumento de secciones, rigidización de uniones) y evaluación comparativa del impacto en solicitaciones y peso estructural.
+\end{itemize}
+\end{minipage}
+\end{frame}
+
+%---------------------------------------------------------
+%SLADE-10
+\section{MODELO ANSYS}
+
+\begin{frame}
+
+\ctitle{MODELO ANSYS}
+
+\begin{minipage}{0.75\textwidth}
+\vspace{-2mm}
+\begin{itemize}\small
+
+    \item \justifying El modelo numérico se implementa en \alert{ANSYS} (entorno de análisis estructural), representando el galpón mediante elementos de barras para miembros principales y secundarios, considerando condiciones de apoyo y vínculos acordes a su configuración real.
+    \vspace{0.5mm}
+    \item Se incorporan propiedades mecánicas compatibles con \alert{ASTM A36} y criterios de diseño para perfiles conformados en frío según \alert{AISI S100} y \alert{NCh427/2}.
+    \vspace{0.5mm}
+    \item Las acciones sísmicas se determinan conforme a \alert{NCh2369} (versión \alert{2003} y versión \alert{2025}), mientras que las acciones de viento se determinan conforme a \alert{NCh432} (versión \alert{1971} y versión \alert{2025}).
+    \vspace{0.5mm}
+    \item Los resultados principales extraídos del modelo incluyen: \alert{cortes basales máximos}, \alert{desplazamientos laterales} y \alert{factores de utilización} de miembros y conexiones.
+    \vspace{0.5mm}
+    \item El modelo permite evaluar la necesidad de adecuación mediante refuerzos conceptuales y comparar la variación de demandas y el efecto en el peso global de la estructura.
+\end{itemize}
+\end{minipage}
+\end{frame}
+
+%---------------------------------------------------------
+%SLADE-11
+\section{CONCLUSIONES Y COMENTARIOS}
+
+\begin{frame}
+
+\ctitle{CONCLUSIONES Y COMENTARIOS}
+
+\begin{minipage}{0.75\textwidth}
+\vspace{-2mm}
+\begin{itemize}\small
+
+    \item \justifying La actualización de \alert{NCh2369} y \alert{NCh432} puede producir incrementos relevantes en las demandas de diseño de galpones industriales, afectando tanto la respuesta global como la verificación de miembros y uniones.
+    \vspace{1mm}
+    \item La comparación se centra en métricas de control: \alert{cortes basales}, \alert{desplazamientos laterales} y \alert{factores de utilización}, permitiendo identificar los elementos críticos bajo normativa vigente.
+    \vspace{1mm}
+    \item La condición existente y el levantamiento de escuadrías reales son determinantes para una evaluación representativa; los resultados dependen de la calidad de materiales estimada y de las hipótesis de modelación.
+    \vspace{1mm}
+    \item En caso de incumplimientos, se proponen \alert{refuerzos conceptuales} orientados a mejorar rigidez lateral, capacidad resistente y desempeño de conexiones, sin desarrollar detalles constructivos ni planos de ejecución.
+    \vspace{1mm}
+    \item El estudio contribuye a establecer criterios de reevaluación de estructuras industriales existentes ante cambios normativos, apoyando decisiones técnicas de adecuación y seguridad.
+\end{itemize}
+\end{minipage}
+\end{frame}
+%---------------------------------------------------------
+
+% REFERENCIAS
+\nocite{*}
+
+\begin{frame}
+\ctitle{REFERENCIAS}
+\hspace{10mm}% <-- ajusta este valor
+\begin{minipage}{0.75\textwidth}
+\vspace{-2mm}
+\scriptsize
+\textbf{Normas Chilenas (INN)}
+\vspace{1mm}
+\printbibliography[heading=none, keyword=norma-ch]
+\end{minipage}
+\end{frame}
+
+\begin{frame}
+\ctitle{REFERENCIAS}
+\hspace{10mm}% <-- ajusta este valor
+\begin{minipage}{0.75\textwidth}
+\vspace{-3mm}
+\scriptsize
+\textbf{Normas Internacionales y Libro de Texto}
+\vspace{1mm}
+\printbibliography[heading=none, keyword=norma-int]
+\end{minipage}
+\end{frame}
+
+\begin{frame}
+\ctitle{REFERENCIAS}
+\hspace{10mm}% <-- ajusta este valor
+\begin{minipage}{0.75\textwidth}
+\vspace{-2mm}
+\scriptsize
+\textbf{Tesis y Memorias de Título}
+\vspace{1mm}
+\printbibliography[heading=none, keyword=tesis]
+\end{minipage}
+\end{frame}
+\end{document}

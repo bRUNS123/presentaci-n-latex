@@ -1,0 +1,71 @@
+Propuesta de Tema de Memoria
+Programa: Ingeniería Civil en Obras Civiles (vespertino)
+Semestre: 2-2025 Modalidad: Memoria tradicional
+Categoría: Proyecto para Empresa Área estudio: Estructural
+Estudiante 1: Bruno Alonso Franco Sentis Rut: 18.166.311-1
+Correo electrónico E1: bruno.franco@ind.cl
+N° Celular 977586214
+Estudiante 2: Cristofer Walter Bordones Armijo Rut: 19.276.223-5
+Correo electrónico E2: cristofer.bordones@usach.cl
+N° Celular 990523230
+Profesor guía: Jorge Pi Luco
+Profesor co-guía:
+Profesor comisión 1:
+Profesor comisión 2:
+Título de la propuesta Comparación del diseño estructural de un galpón de acero en base a 
+la actualización de la norma sísmica (NCh2369) y la norma de viento (NCh432)
+Objetivo general Comparar las respuestas relevantes para el diseño estructural en base a las 
+actualizaciones de las normas NCh2369 y NCh432, con sus versiones anteriores.
+Resumen de la propuesta 
+La presente propuesta aborda la actualización del diseño estructural de un galpón industrial
+recepcionado en el 2022, con una superficie en planta de 4304m2 y altura al hombro de 7.53m 
+ubicado en la comuna de Maipú, Región Metropolitana. El diseño original se realizó en base 
+a la norma sísmica NCh2369Of2003 y la norma de viento NCh432Of1971, ambas normas de 
+cargas eventuales han sido actualizadas este año, y dado que este tipo de estructuras son 
+muy susceptibles a las cargas de vientos y sísmica es que es necesario evaluar la respuesta 
+del diseño original de la estructura con las nuevas actualizaciones de las solicitaciones, para 
+así asegurar la estabilidad y el correcto comportamiento de la estructura ante las nuevas 
+cargas. Las respuestas a analizar corresponden a los cortes basales máximos, los 
+desplazamientos laterales debido a las cargas eventuales, los factores de utilizaciones de los 
+perfiles y sus conexiones, entre otros. Debido a que la estructura es existente y se cuenta con 
+los planos de diseño, se realiza un levantamiento estructural con instrumentos que permiten 
+medir espesores de los perfiles tubulares existentes, para así determinar las escuadrías de los 
+perfiles instalados en terreno, lo que sirve de base para la modelación estructural al edificio, 
+la cual se hace con las normas empleadas en el diseño original y las actualizadas. Para el 
+diseño actualizado se proponen los refuerzos necesarios para garantizar un diseño optimo y 
+eficiente, comparando el incremento en las fuerzas solicitantes máximas y por ende el peso 
+final de la estructura. 
+Universidad de Santiago de Chile | Departamento de Ingeniería en Obras Civiles
+Avenida Víctor Jara 3659 | Estación Central | Santiago | Chile
+Email: titulaciones.oocc@usach.cl | Teléfono: +56 2 271 82 806
+www.obrasciviles.usach.cl
+Alcances
+• Calidad de acero estándar ASTM A36.
+• Diseño en base a la especificación AISI S100 y la noma NCh427/2, debido a que los 
+perfiles son conformados en frío.
+• Diseño estructural en base al levantamiento realizado.
+• Evaluación del sismo en base a la norma NCh2369, según la versión oficial del 2003 y 
+la actualización del 2025.
+• Evaluación del viento en base a la norma NCh432, según la versión oficial del 1971 y 
+la actualización del 2025.
+Limitaciones
+• No se considera la estimación de costos ni análisis económico de las alternativas de 
+refuerzo o adecuación.
+• El resultado de los análisis esta en base a la calidad de los materiales estimados. 
+• Las propuestas de refuerzo o adecuación se presentan a nivel conceptual, sin 
+desarrollar planos, detalles constructivos ni especificaciones de ejecución.
+• No se realiza estudio de suelos ni análisis de fundaciones. 
+Referencias
+• Instituto Nacional de normalización. (2019). NCh427/2:2019 Diseño y construcción
+en acero Parte 2: Estructuras con elementos conformados en frio. Santiago, Chile: 
+INN.
+• Instituto Nacional de normalización. (2017). NCh3171:2017 Combinaciones de carga. 
+Santiago, Chile: INN.
+• Instituto Nacional de normalización. (2025). NCh2369:2025 Diseño sísmico de 
+estructuras e instalaciones industriales. Santiago, Chile: INN.
+• Instituto Nacional de normalización. (2025). NCh432:2025 Diseño estructural –
+Cargas de viento. Santiago, Chile: INN.
+• American Iron and Steel Institute. (2016). AISI S100-16: North American Specification 
+for the Design of Cold-Formed Steel Structural Members. Washington, DC: AISI.
+• American Iron and Steel Institute. (2020). AISI S100-16 with Supplement 3 (2020). 
+Washington, DC: AISI.

@@ -1,0 +1,553 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{AISC360_22}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f8261e92abf0e92f18ee0580dbc82200}{%
+           family={{American Institute of Steel Construction}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chicago, Illinois}%
+      }
+      \list{publisher}{1}{%
+        {AISC}%
+      }
+      \strng{namehash}{f8261e92abf0e92f18ee0580dbc82200}
+      \strng{fullhash}{f8261e92abf0e92f18ee0580dbc82200}
+      \strng{fullhashraw}{f8261e92abf0e92f18ee0580dbc82200}
+      \strng{bibnamehash}{f8261e92abf0e92f18ee0580dbc82200}
+      \strng{authorbibnamehash}{f8261e92abf0e92f18ee0580dbc82200}
+      \strng{authornamehash}{f8261e92abf0e92f18ee0580dbc82200}
+      \strng{authorfullhash}{f8261e92abf0e92f18ee0580dbc82200}
+      \strng{authorfullhashraw}{f8261e92abf0e92f18ee0580dbc82200}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{ANSI/AISC 360-22}: Specification for Structural Steel Buildings}
+      \field{year}{2022}
+      \true{nocite}
+      \keyw{norma-int}
+    \endentry
+    \entry{AISI_S100_16}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c839056a4900f46f64cd74009bb2c24b}{%
+           family={{American Iron and Steel Institute}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Washington, DC}%
+      }
+      \list{publisher}{1}{%
+        {AISI}%
+      }
+      \strng{namehash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{fullhash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{fullhashraw}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{bibnamehash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{authorbibnamehash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{authornamehash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{authorfullhash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{authorfullhashraw}{c839056a4900f46f64cd74009bb2c24b}
+      \field{extraname}{1}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{AISI S100-16}: North American Specification for the Design of Cold-Formed Steel Structural Members}
+      \field{year}{2016}
+      \true{nocite}
+      \keyw{norma-int}
+    \endentry
+    \entry{AISI_S100_20}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c839056a4900f46f64cd74009bb2c24b}{%
+           family={{American Iron and Steel Institute}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Washington, DC}%
+      }
+      \list{publisher}{1}{%
+        {AISI}%
+      }
+      \strng{namehash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{fullhash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{fullhashraw}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{bibnamehash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{authorbibnamehash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{authornamehash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{authorfullhash}{c839056a4900f46f64cd74009bb2c24b}
+      \strng{authorfullhashraw}{c839056a4900f46f64cd74009bb2c24b}
+      \field{extraname}{2}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{AISI S100-16} with Supplement 3 (2020)}
+      \field{year}{2020}
+      \true{nocite}
+      \keyw{norma-int}
+    \endentry
+    \entry{ASTM_A36}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=485576da492c1d30068adfd77e2f7a82}{%
+           family={{ASTM International}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {West Conshohocken, PA}%
+      }
+      \list{publisher}{1}{%
+        {ASTM International}%
+      }
+      \strng{namehash}{485576da492c1d30068adfd77e2f7a82}
+      \strng{fullhash}{485576da492c1d30068adfd77e2f7a82}
+      \strng{fullhashraw}{485576da492c1d30068adfd77e2f7a82}
+      \strng{bibnamehash}{485576da492c1d30068adfd77e2f7a82}
+      \strng{authorbibnamehash}{485576da492c1d30068adfd77e2f7a82}
+      \strng{authornamehash}{485576da492c1d30068adfd77e2f7a82}
+      \strng{authorfullhash}{485576da492c1d30068adfd77e2f7a82}
+      \strng{authorfullhashraw}{485576da492c1d30068adfd77e2f7a82}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{ASTM A36/A36M-19}: Standard Specification for Carbon Structural Steel}
+      \field{year}{2019}
+      \true{nocite}
+      \keyw{norma-int}
+    \endentry
+    \entry{Beltran_2011}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=04d626509bc01d0c230988fb19d7f326}{%
+           family={Beltrán\bibnamedelima Revillard},
+           familyi={B\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={Alejandra\bibnamedelima Marlene},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad Austral de Chile}%
+      }
+      \list{location}{1}{%
+        {Valdivia, Chile}%
+      }
+      \strng{namehash}{04d626509bc01d0c230988fb19d7f326}
+      \strng{fullhash}{04d626509bc01d0c230988fb19d7f326}
+      \strng{fullhashraw}{04d626509bc01d0c230988fb19d7f326}
+      \strng{bibnamehash}{04d626509bc01d0c230988fb19d7f326}
+      \strng{authorbibnamehash}{04d626509bc01d0c230988fb19d7f326}
+      \strng{authornamehash}{04d626509bc01d0c230988fb19d7f326}
+      \strng{authorfullhash}{04d626509bc01d0c230988fb19d7f326}
+      \strng{authorfullhashraw}{04d626509bc01d0c230988fb19d7f326}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Profesor Patrocinante: Alfonso Castro Bustamante}
+      \field{title}{Efectos de las Cargas de Viento sobre las Estructuras. Análisis de la Norma {NCH 432 OF 71}}
+      \field{type}{Memoria de título}
+      \field{year}{2011}
+      \true{nocite}
+      \keyw{tesis}
+    \endentry
+    \entry{NCh432_1971}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=88c6b5741bef440973c747b421fe6b51}{%
+           family={{Instituto Nacional de Normalización}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \list{publisher}{1}{%
+        {INN}%
+      }
+      \strng{namehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \strng{bibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorbibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authornamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{NCh432 Of.1971}: Acción del viento sobre las construcciones}
+      \field{year}{1971}
+      \true{nocite}
+      \keyw{norma-ch}
+    \endentry
+    \entry{Nch2369_2003}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=88c6b5741bef440973c747b421fe6b51}{%
+           family={{Instituto Nacional de Normalización}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \list{publisher}{1}{%
+        {INN}%
+      }
+      \strng{namehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \strng{bibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorbibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authornamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \field{extraname}{2}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{NCh2369 Of.2003}: Diseño sísmico de estructuras e instalaciones industriales}
+      \field{year}{2003}
+      \true{nocite}
+      \keyw{norma-ch}
+    \endentry
+    \entry{NCh3171}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=88c6b5741bef440973c747b421fe6b51}{%
+           family={{Instituto Nacional de Normalización}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \list{publisher}{1}{%
+        {INN}%
+      }
+      \strng{namehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \strng{bibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorbibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authornamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \field{extraname}{3}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{NCh3171:2017}: Combinaciones de carga}
+      \field{year}{2017}
+      \true{nocite}
+      \keyw{norma-ch}
+    \endentry
+    \entry{NCh427_2}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=88c6b5741bef440973c747b421fe6b51}{%
+           family={{Instituto Nacional de Normalización}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \list{publisher}{1}{%
+        {INN}%
+      }
+      \strng{namehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \strng{bibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorbibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authornamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \field{extraname}{4}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{NCh427/2:2019}: Diseño y construcción en acero Parte 2: Estructuras con elementos conformados en frío}
+      \field{year}{2019}
+      \true{nocite}
+      \keyw{norma-ch}
+    \endentry
+    \entry{Nch2369}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=88c6b5741bef440973c747b421fe6b51}{%
+           family={{Instituto Nacional de Normalización}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \list{publisher}{1}{%
+        {INN}%
+      }
+      \strng{namehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \strng{bibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorbibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authornamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \field{extraname}{5}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{NCh2369:2025}: Diseño sísmico de estructuras e instalaciones industriales}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{norma-ch}
+    \endentry
+    \entry{NCh432}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=88c6b5741bef440973c747b421fe6b51}{%
+           family={{Instituto Nacional de Normalización}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \list{publisher}{1}{%
+        {INN}%
+      }
+      \strng{namehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{fullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \strng{bibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorbibnamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authornamehash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhash}{88c6b5741bef440973c747b421fe6b51}
+      \strng{authorfullhashraw}{88c6b5741bef440973c747b421fe6b51}
+      \field{extraname}{6}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{NCh432:2025}: Diseño estructural -- Cargas de viento}
+      \field{year}{2025}
+      \true{nocite}
+      \keyw{norma-ch}
+    \endentry
+    \entry{Ossandon_2008}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=12fc5635bdd0d98a77d0c17e033d2d03}{%
+           family={Ossandón\bibnamedelima Tapia},
+           familyi={O\bibinitperiod\bibinitdelim T\bibinitperiod},
+           given={Rodrigo\bibnamedelima Andrés},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Chile}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \strng{namehash}{12fc5635bdd0d98a77d0c17e033d2d03}
+      \strng{fullhash}{12fc5635bdd0d98a77d0c17e033d2d03}
+      \strng{fullhashraw}{12fc5635bdd0d98a77d0c17e033d2d03}
+      \strng{bibnamehash}{12fc5635bdd0d98a77d0c17e033d2d03}
+      \strng{authorbibnamehash}{12fc5635bdd0d98a77d0c17e033d2d03}
+      \strng{authornamehash}{12fc5635bdd0d98a77d0c17e033d2d03}
+      \strng{authorfullhash}{12fc5635bdd0d98a77d0c17e033d2d03}
+      \strng{authorfullhashraw}{12fc5635bdd0d98a77d0c17e033d2d03}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Profesor Guía: Fernando Yáñez Uribe}
+      \field{title}{Determinación de la Acción del Viento sobre las Estructuras en Chile}
+      \field{type}{Memoria de título}
+      \field{year}{2008}
+      \true{nocite}
+      \keyw{tesis}
+    \endentry
+    \entry{Pi_acero}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=dbfcd7a9c60ab6c11487428b5df03ced}{%
+           family={Pi\bibnamedelima Luco},
+           familyi={P\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={Jorge},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \strng{namehash}{dbfcd7a9c60ab6c11487428b5df03ced}
+      \strng{fullhash}{dbfcd7a9c60ab6c11487428b5df03ced}
+      \strng{fullhashraw}{dbfcd7a9c60ab6c11487428b5df03ced}
+      \strng{bibnamehash}{dbfcd7a9c60ab6c11487428b5df03ced}
+      \strng{authorbibnamehash}{dbfcd7a9c60ab6c11487428b5df03ced}
+      \strng{authornamehash}{dbfcd7a9c60ab6c11487428b5df03ced}
+      \strng{authorfullhash}{dbfcd7a9c60ab6c11487428b5df03ced}
+      \strng{authorfullhashraw}{dbfcd7a9c60ab6c11487428b5df03ced}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeldatesource}{nodate}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{1}
+      \field{title}{Diseño de Estructuras de Acero con Análisis y Aplicaciones Basado en las Especificaciones ANSI/AISC360 y AISI S100}
+      \true{nocite}
+      \keyw{norma-int}
+    \endentry
+    \entry{Ramirez_2024}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9546ec482c9f01c460e12dd0bb13ba3d}{%
+           family={Ramírez\bibnamedelima Figueroa},
+           familyi={R\bibinitperiod\bibinitdelim F\bibinitperiod},
+           given={Karina\bibnamedelima Belén},
+           giveni={K\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Concepción}%
+      }
+      \list{location}{1}{%
+        {Concepción, Chile}%
+      }
+      \strng{namehash}{9546ec482c9f01c460e12dd0bb13ba3d}
+      \strng{fullhash}{9546ec482c9f01c460e12dd0bb13ba3d}
+      \strng{fullhashraw}{9546ec482c9f01c460e12dd0bb13ba3d}
+      \strng{bibnamehash}{9546ec482c9f01c460e12dd0bb13ba3d}
+      \strng{authorbibnamehash}{9546ec482c9f01c460e12dd0bb13ba3d}
+      \strng{authornamehash}{9546ec482c9f01c460e12dd0bb13ba3d}
+      \strng{authorfullhash}{9546ec482c9f01c460e12dd0bb13ba3d}
+      \strng{authorfullhashraw}{9546ec482c9f01c460e12dd0bb13ba3d}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labeldatesource}{nodate}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Profesor Guía: Rodrigo Silva Muñoz}
+      \field{title}{Evaluación del Desempeño Sísmico de Edificio Celda de Columna, Diseñado según {NCh2369} 2023}
+      \field{type}{Memoria de título}
+      \true{nocite}
+      \keyw{tesis}
+    \endentry
+    \entry{Riquelme_2022}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=79f1581edb58067744b11a5532e7662e}{%
+           family={Riquelme\bibnamedelima Herrera},
+           familyi={R\bibinitperiod\bibinitdelim H\bibinitperiod},
+           given={Roberto\bibnamedelima Iván},
+           giveni={R\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Chile}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \strng{namehash}{79f1581edb58067744b11a5532e7662e}
+      \strng{fullhash}{79f1581edb58067744b11a5532e7662e}
+      \strng{fullhashraw}{79f1581edb58067744b11a5532e7662e}
+      \strng{bibnamehash}{79f1581edb58067744b11a5532e7662e}
+      \strng{authorbibnamehash}{79f1581edb58067744b11a5532e7662e}
+      \strng{authornamehash}{79f1581edb58067744b11a5532e7662e}
+      \strng{authorfullhash}{79f1581edb58067744b11a5532e7662e}
+      \strng{authorfullhashraw}{79f1581edb58067744b11a5532e7662e}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Profesor Guía: Ricardo Herrera Mardones}
+      \field{title}{Efectos de las Modificaciones a la Demanda y Requisitos de Diseño de la Norma {NCH 2369} sobre el Dimensionamiento y Desempeño Sísmico de Estructuras Industriales de Marco Arriostrado}
+      \field{type}{Tesis de Magíster}
+      \field{year}{2022}
+      \true{nocite}
+      \keyw{tesis}
+    \endentry
+    \entry{Zuniga_2017}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ec0f6d7194692a3c835923d5e7a58e43}{%
+           family={Zúñiga\bibnamedelima Rodríguez},
+           familyi={Z\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={Leandro\bibnamedelima José},
+           giveni={L\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Chile}%
+      }
+      \list{location}{1}{%
+        {Santiago, Chile}%
+      }
+      \strng{namehash}{ec0f6d7194692a3c835923d5e7a58e43}
+      \strng{fullhash}{ec0f6d7194692a3c835923d5e7a58e43}
+      \strng{fullhashraw}{ec0f6d7194692a3c835923d5e7a58e43}
+      \strng{bibnamehash}{ec0f6d7194692a3c835923d5e7a58e43}
+      \strng{authorbibnamehash}{ec0f6d7194692a3c835923d5e7a58e43}
+      \strng{authornamehash}{ec0f6d7194692a3c835923d5e7a58e43}
+      \strng{authorfullhash}{ec0f6d7194692a3c835923d5e7a58e43}
+      \strng{authorfullhashraw}{ec0f6d7194692a3c835923d5e7a58e43}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Profesor Guía: Ricardo Herrera Mardones}
+      \field{title}{Análisis del Efecto de las Modificaciones de la Norma {NCh2369} en el Diseño y Desempeño de Estructuras Industriales de Acero}
+      \field{type}{Memoria de título}
+      \field{year}{2017}
+      \true{nocite}
+      \keyw{tesis}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

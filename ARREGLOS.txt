@@ -1,0 +1,43 @@
+1.- Primera diapositiva el texto no puede quedar cortado en medio de una oración "norma de viento (NCh432)"
+el Nch432 pasa a la siguiente linea (esta mal).
+2.- Primera diapositiva agregar a miembros de comisión : LUIS LEIVA ARAVENA y FERNANDO IBAÑEZ LARA
+3.- Debe decir Presentación N°1
+4.- Diapositiva 2: Evitar mucho texto   
+4.- Diapositiva 2: Imagen del Galpón (yo proporcionaré).
+4.- Separar en 2 diapositivas una General y otra más especifica de nuestro proyecto.
+5.- Objetivo General más grande.
+6.- Objetivos Especificos (más acotado, una linea por objetivo).
+7.- Descripción del problema (Figura que explique el problema)
+8.- Descripción del problema, también más acotado y que mencione que las oficiales se comparan con las nuevas.
+9.. acciones de diseño o cargas de diseño.
+10.- Alcances (Materiales, Especificaciones Diseño) esta bien pero más punteado.
+11.- Textos punteados (no más de 2 lineas).
+12.- Metodologia (Imagen grafica) Diagrama de flujo  (Levantamiento, Modelación, Análisis, Resultados y Comparación)
+13.- Modelo es SAP2000 no es ANSYS (Modelo computación modelos finitios) modelo SAP2000 v24.2.0
+13.- Diapositivo Modelo más acotado (Imagen del galpón Modelo SAP2000)
+14.- Limitiación de Software no permite incorporar Espectros, si no que se ingresaran los calculados mediante planillas.
+15.- Conclusiones y Comentarios solamente enfocarse en lo que esperariamos ver, no en resultados reales.
+15.- Punteos conclusiones, dado que hay poco contenido, no se ha desarrollado es la primera presentación.
+16.- La ultima tapa es la misma que la primera (contraportada)
+17.- Formato de llamado, si es que usamos referencias, debe estar referenciado en la misma presentación.
+18.- Referencias bien linkeadas.
+
+
+(Para la Introducción)
+19.- En vez de poner Semestre 2, 2025... poner fecha 26 de Marzo del 2026
+20.- El texto no tiene nada especulativo, todo debe estar basado en normas o en literatura. (aseveraciones con referencias)
+21.- No podrian "todos los galpones industriales" debe ser "Galpones cerrados mas susceptibles al viento que al sismo,
+porque no son muy pesados, pero áreas dispuestas al viento.
+22.- Para esta estructura de caracter industrial, la norma que mejor se ajusta es la NCh2369 (Diseño sismico de estructuras e instalaciones industriales)
+23.- Para el viento la NCh432 (Acción del viento sobre las construcciones)
+24.- Ambas fueron actualziadas el 2025 y se comparara con sus versiones oficiales.
+25.- Altura del hombro 7.50m
+26.- Contar más hechos. (Ejemplo: El galpón se encuentra en una zona de riesgo sísmico moderado, por lo que es importante evaluar su comportamiento ante eventos sísmicos.)
+27.- No utilizar palabras que son subjetivas. "Relevantes" "Importantes" etc. (Objetivo General)
+28.- No usar Calificativos.
+29.- Definir calidades de los perfiles.
+30.- Perfiles Tubest, conformado en frio de grandes diametros.
+31.- Alcances y limitaciones (Punteos)
+32.- Metodologia (Diagrama de flujo)
+33.- Conclusiones (lo que se espera ver, no resultados reales)
+
